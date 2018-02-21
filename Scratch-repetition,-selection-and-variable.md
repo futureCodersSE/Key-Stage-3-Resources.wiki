@@ -15,11 +15,10 @@ Exercise 2 - Control the speed of the fish with a variable
 * Change the amount the fish moves each time to make it bigger - does it get faster?  Does it get slower if you reduce the number?
 * Discuss - How about if a variable could be used to control the speed?
 * Create a variable called speed, make it a slider  
-* Add the variable to the top of your program  
 * Run the program - does it change the speed? Why not?  
 * Change the move instruction so that it moves by the value of speed rather than by a number  
-* Run the program again - does it change the speed now? Why not?
+* Run the program again - does it change the speed now?
 * Discuss where the set speed should be read to make sure that it can be changed as you go.  
 * Move the reading of the speed variable and test it again.  
 
-Challenge:  add a second variable to control the angle that the fish turns.  Now run the game and check that the fish's speed can change and that it's angle can change as well.
+Challenge:  add a second variable to control the angle that the fish turns.  Now run the game and check that the fish's speed can change and that it's angle can change as well.  Test that both variables are working.
