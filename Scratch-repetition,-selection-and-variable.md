@@ -21,4 +21,10 @@ Exercise 2 - Control the speed of the fish with a variable
 * Discuss where the set speed should be read to make sure that it can be changed as you go.  
 * Move the reading of the speed variable and test it again.  
 
-Challenge:  add a second variable to control the angle that the fish turns.  Now run the game and check that the fish's speed can change and that it's angle can change as well.  Test that both variables are working.
+## Challenge:  
+add a second variable to control the angle that the fish turns.  Now run the game and check that the fish's speed can change and that it's angle can change as well.  Test that both variables are working.
+
+## Skills learnt:
+Using continuous repetition (repeat forever)  
+Using selection (if)  
+Creating and using variables.  
