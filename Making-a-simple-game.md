@@ -24,7 +24,18 @@ Now let's plan a challenging game.
 
 * add a second witch
 * add speed variables for the witches so that you can adjust their speeds (if you can't remember how to do this, can you find a tutorial video?) 
-* add a box on the left so that the lobster must get the key and then get back to the box in order to win the game. (where will you put the box, what sound will the b
+* add a box on the left so that the lobster must get the key and then get back to the box in order to win the game. (where will you put the box, what sound will the lobster make when it opens the box?)
+* make all witches fly into the box when the lobster opens it with key (turn towards?).  
+
+### Skills used:
+
+**Remember techniques** learnt from a video tutorial.  
+**Find** a video tutorial to help remind you how to use a technique.   
+**Scale** a sprite image.  
+Program a set of **events**.  
+Add a **variable**.  
+Work out the **logic** to finish the game.  
+**Test** progressively.  
 
 
  
