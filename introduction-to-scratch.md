@@ -16,3 +16,8 @@ Learn how to use the copy tool to copy and paste instructions for repetition (un
 * change pen colour between each turn
 
 4.  Experiment with other shapes and composite shapes.
+
+### Learning:
+
+Using Scratch to create a simple program.  
+Writing a sequence of instructions to solve a simple problem.  
