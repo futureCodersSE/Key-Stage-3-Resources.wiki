@@ -2,4 +2,5 @@
 
 This wiki will contain a set of pages for delivery of blocks of ten, one-hour sessions for Key Stage 3 Computing.  
 
-[Block 1 - Introductory sessions](block-1)
+[Block 1 - Introductory sessions](block-1)  
+10 planned sessions to cover
