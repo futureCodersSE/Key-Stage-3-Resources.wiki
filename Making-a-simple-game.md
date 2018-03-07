@@ -20,9 +20,11 @@ Then make the game.
 
 ***Test the game again***  
 
+Now let's plan a challenging game.  
+
 * add a second witch
-* add a speed variable for the second witch so that you can adjust her speed
-* 
+* add speed variables for the witches so that you can adjust their speeds (if you can't remember how to do this, can you find a tutorial video?) 
+* add a box on the left so that the lobster must get the key and then get back to the box in order to win the game. (where will you put the box, what sound will the b
 
 
  
