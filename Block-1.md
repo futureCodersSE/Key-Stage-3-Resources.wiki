@@ -2,9 +2,9 @@
 [1.  Introduction to programming with Scratch (sequences, algorithms)](introduction-to-scratch)  
 [2.  More programming with Scratch (variables, repetition, selection)](scratch-variables)    
 [3.  Create a game with Scratch ( planning and use of techniques)](making-a-simple-game)  
+[4.  Spreadsheets - track volleyball league statistics (online search for statistics, using formulae to calculate percentages, improving the presentation of a spreadsheet)](creating-a-spreadsheet)  
 
 ## Using standard applications to solve simple problems
-[4.  Spreadsheet - track volleyball league statistics (online search for statistics, using formulae to calculate percentages, improving the presentation of a spreadsheet)]()  
 [5.  Word processing - presenting a piece of creative writing with illustrations.(combining text and images, configuring and using spelling and grammar checkers)]()  
 [6.  Create a PDF document containing a review of progress on the Code Combat game (save as PDF, taking screenshots, cropping images, combining text and images)]()  
 
